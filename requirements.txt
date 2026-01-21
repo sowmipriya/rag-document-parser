@@ -1,0 +1,21 @@
+# Core dependencies
+langchain==0.1.20
+chromadb==0.4.22
+sentence-transformers>=2.3.0
+streamlit==1.29.0
+
+# Document processing
+pypdf==3.17.4
+
+# LLM providers
+openai==1.6.1
+anthropic==0.18.1
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+
+# Optional: For better performance
+# torch>=2.0.0  # Uncomment if you want to use GPU acceleration
+# accelerate>=0.25.0
+
